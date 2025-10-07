@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Openix.Tests/Openix.Tests.csproj" />
+  <Project Path="Openix/Openix.csproj" />
+</Solution>
